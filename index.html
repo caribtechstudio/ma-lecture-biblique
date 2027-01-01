@@ -243,6 +243,29 @@
     .faq-item.open .faq-a { max-height: 300px; padding-bottom: 20px; }
     .faq-a p { font-size: 14px; color: var(--text2); line-height: 1.7; }
 
+    /* MESSAGE */
+    .site-message { display: none; align-items: center; gap: 16px; margin-top: 64px; padding: 16px clamp(20px, 5vw, 80px); background: #102248; }
+    .site-message.visible-message { display: flex; }
+    .site-message-text { flex: 1; color: #fff; font-size: 15px; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
+    .site-message-text span { display: block; white-space: pre-line; }
+    a.site-message-text strong::after { content: "›"; margin-left: 10px; color: #9eb8f2; font-size: 20px; line-height: 1; }
+    .site-message-close { flex-shrink: 0; width: 44px; height: 44px; background: none; border: none; color: #9eb8f2; font-size: 20px; cursor: pointer; }
+
+    /* UPDATES */
+    #updates { scroll-margin-top: 24px; }
+    .updates-wrap { max-width: 860px; margin: 0 auto; }
+    .updates-header { margin-bottom: 48px; }
+    .android-note { padding: 28px; margin-bottom: 48px; background: var(--card); border: 1px solid var(--border); border-radius: 20px; }
+    .android-note p { font-size: 15px; color: var(--text2); line-height: 1.65; max-width: 62ch; }
+    .android-note h3, .release h3 { font-size: 20px; font-weight: 700; color: var(--text); letter-spacing: -.3px; }
+    .android-note h3 { margin-bottom: 8px; }
+    .release { display: grid; grid-template-columns: 180px 1fr; gap: 24px; padding: 32px 0; border-top: 1px solid var(--border); }
+    .release-date { font-size: 14px; color: var(--text2); margin-top: 6px; }
+    .release ul { list-style: none; display: flex; flex-direction: column; gap: 18px; }
+    .release li strong { display: block; font-size: 15px; color: var(--text); margin-bottom: 4px; }
+    .release li span { font-size: 14px; color: var(--text2); line-height: 1.6; }
+    @media (max-width: 640px) { .release { grid-template-columns: 1fr; gap: 20px; } }
+
     /* CTA */
     .cta-section { text-align: center; background: var(--bg2); padding: clamp(60px, 8vw, 100px) clamp(20px, 5vw, 80px); position: relative; overflow: hidden; }
     .cta-glow { position: absolute; width: 500px; height: 500px; border-radius: 50%; top: 50%; left: 50%; transform: translate(-50%,-50%); background: radial-gradient(circle, oklch(65% 0.22 265 / 0.12), transparent 70%); pointer-events: none; }
@@ -365,6 +388,7 @@
   <ul class="nav-links">
     <li><a href="#features" data-fr="Fonctionnalités" data-en="Features">Fonctionnalités</a></li>
     <li><a href="#screenshots" data-fr="Aperçu" data-en="Preview">Aperçu</a></li>
+    <li><a href="#updates" data-fr="Nouveautés" data-en="What's new">Nouveautés</a></li>
     <li><a href="#faq" data-fr="FAQ" data-en="FAQ">FAQ</a></li>
     <li><a href="#donate" data-fr="Soutenir" data-en="Support">Soutenir</a></li>
     <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
@@ -385,6 +409,9 @@
     <span></span><span></span><span></span>
   </button>
 </nav>
+
+<!-- MESSAGE (contenu lu dans messages.json) -->
+<div class="site-message" id="site-message" role="status"></div>
 
 <!-- HERO -->
 <section class="hero" id="home">
@@ -559,6 +586,37 @@
   <div class="gallery-dots" id="gallery-dots"></div>
 </section>
 
+<!-- UPDATES -->
+<section id="updates">
+  <div class="updates-wrap">
+    <div class="updates-header reveal">
+      <h2 class="section-title" data-fr="Nouveautés" data-en="What&#x27;s new">Nouveautés</h2>
+      <p class="section-subtitle" data-fr="Ce qui change dans l&#x27;application, version après version." data-en="What changes in the app, version by version.">Ce qui change dans l'application, version après version.</p>
+    </div>
+    <div class="android-note reveal">
+      <h3 data-fr="La version Android arrive bientôt" data-en="The Android version is coming soon">La version Android arrive bientôt</h3>
+      <p data-fr="Ma Lecture Biblique est en cours de développement pour Android. La date de sortie sera annoncée ici." data-en="My Bible Reading is being developed for Android. The release date will be announced here.">Ma Lecture Biblique est en cours de développement pour Android. La date de sortie sera annoncée ici.</p>
+    </div>
+    <article class="release">
+      <div><h3>Version 1.4.1</h3><p class="release-date" data-fr="Bientôt sur l&#x27;App Store" data-en="Coming soon to the App Store">Bientôt sur l'App Store</p></div>
+      <ul>
+        <li><strong data-fr="Lecture Vie chrétienne rétablie" data-en="Christian Life reading fixed">Lecture Vie chrétienne rétablie</strong><span data-fr="La lecture de la semaine s&#x27;affiche de nouveau quand elle est à cheval sur deux années." data-en="The weekly reading loads again when the week spans two years.">La lecture de la semaine s'affiche de nouveau quand elle est à cheval sur deux années.</span></li>
+        <li><strong data-fr="Compatible avec la nouvelle JW Library" data-en="Ready for the new JW Library">Compatible avec la nouvelle JW Library</strong><span data-fr="Vos lectures s&#x27;ouvrent au bon chapitre dans la nouvelle version de JW Library." data-en="Your readings open at the right chapter in the new version of JW Library.">Vos lectures s'ouvrent au bon chapitre dans la nouvelle version de JW Library.</span></li>
+        <li><strong data-fr="Notifications dans l&#x27;application" data-en="In-app notifications">Notifications dans l'application</strong><span data-fr="Une cloche sur l&#x27;accueil signale les nouvelles versions et les informations importantes." data-en="A bell on the home screen tells you about new versions and important information.">Une cloche sur l&#x27;accueil signale les nouvelles versions et les informations importantes.</span></li>
+      </ul>
+    </article>
+    <article class="release">
+      <div><h3>Version 1.4</h3><p class="release-date" data-fr="22 août 2026" data-en="August 22, 2026">22 août 2026</p></div>
+      <ul>
+        <li><strong data-fr="Widget sur l&#x27;écran d&#x27;accueil" data-en="Home Screen widget">Widget sur l'écran d'accueil</strong><span data-fr="Votre lecture du jour est visible sur l&#x27;écran d&#x27;accueil et l&#x27;écran verrouillé. Un appui suffit pour la valider." data-en="Your reading of the day appears on your Home Screen and Lock Screen. One tap marks it as done.">Votre lecture du jour est visible sur l'écran d'accueil et l'écran verrouillé. Un appui suffit pour la valider.</span></li>
+        <li><strong data-fr="Bilans de lecture" data-en="Reading reports">Bilans de lecture</strong><span data-fr="Un résumé de votre progression chaque semaine, chaque mois et chaque année." data-en="A summary of your progress each week, month and year.">Un résumé de votre progression chaque semaine, chaque mois et chaque année.</span></li>
+        <li><strong data-fr="Rappels plus utiles" data-en="Smarter reminders">Rappels plus utiles</strong><span data-fr="Toucher un rappel vous emmène directement à l&#x27;écran concerné." data-en="Tapping a reminder takes you straight to the matching screen.">Toucher un rappel vous emmène directement à l'écran concerné.</span></li>
+        <li><strong data-fr="Vos lectures mieux protégées" data-en="Your readings, better protected">Vos lectures mieux protégées</strong><span data-fr="La sauvegarde de vos données a été renforcée." data-en="Data storage has been reinforced.">La sauvegarde de vos données a été renforcée.</span></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section id="faq">
   <div class="faq-wrap">
@@ -575,7 +633,7 @@
           <span data-fr="Sur quel appareil fonctionne l'application ?" data-en="What device does the app run on?">Sur quel appareil fonctionne l'application ?</span>
           <span class="faq-chevron"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
         </button>
-        <div class="faq-a"><p data-fr="L'application est universelle : elle fonctionne sur iPhone et iPad (iOS). Une version Android est envisagée pour l'avenir." data-en="The app is universal: it runs on both iPhone and iPad (iOS). An Android version is being considered for the future.">L'application est universelle : elle fonctionne sur iPhone et iPad (iOS). Une version Android est envisagée pour l'avenir.</p></div>
+        <div class="faq-a"><p data-fr="L'application est universelle : elle fonctionne sur iPhone et iPad (iOS). Une version Android est en cours de développement." data-en="The app is universal: it runs on both iPhone and iPad (iOS). An Android version is in development.">L'application est universelle : elle fonctionne sur iPhone et iPad (iOS). Une version Android est en cours de développement.</p></div>
       </div>
       <div class="faq-item reveal">
         <button class="faq-q" onclick="toggleFaq(this)">
@@ -756,12 +814,13 @@
   <ul class="footer-links">
     <li><a href="#features" data-fr="Fonctionnalités" data-en="Features">Fonctionnalités</a></li>
     <li><a href="#screenshots" data-fr="Aperçu" data-en="Preview">Aperçu</a></li>
+    <li><a href="#updates" data-fr="Nouveautés" data-en="What's new">Nouveautés</a></li>
     <li><a href="#faq">FAQ</a></li>
     <li><a href="#donate" data-fr="Soutenir" data-en="Support">Soutenir</a></li>
     <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
     <li><a href="fr.html" id="privacy-link" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a></li>
   </ul>
-  <p class="footer-copy">© 2026 Ma Lecture Biblique</p>
+  <p class="footer-copy">© 2027 Ma Lecture Biblique</p>
 </footer>
 
 
@@ -782,7 +841,50 @@ function setLang(lang) {
   const privacy = document.getElementById('privacy-link');
   if (privacy) privacy.href = lang === 'fr' ? 'fr.html' : 'en.html';
   document.documentElement.lang = lang;
+  renderMessage();
 }
+
+// ── Message (même fichier que l'application) ──
+// Affiche le premier message dont "site" vaut true et dont "expire" n'est pas dépassé.
+let messages = [];
+function renderMessage() {
+  const box = document.getElementById('site-message');
+  const today = new Date().toLocaleDateString('sv-SE');
+  const m = messages.find(x => x.site === true && (!x.expire || today <= x.expire));
+  const text = m && ((currentLang === 'en' && m.en) || m.fr);
+  const title = text && text.title;
+  let closed = false;
+  try { closed = m && sessionStorage.getItem('closed-message') === m.id; } catch (e) {}
+  const visible = !!title && !closed;
+  box.replaceChildren();
+  box.classList.toggle('visible-message', visible);
+  if (!visible) return;
+  const isLink = /^https:\/\//.test(m.url || '');
+  const content = document.createElement(isLink ? 'a' : 'span');
+  content.className = 'site-message-text';
+  const heading = document.createElement('strong');
+  heading.textContent = title;
+  content.append(heading);
+  if (text.text) {
+    const body = document.createElement('span');
+    body.textContent = text.text;
+    content.append(body);
+  }
+  if (isLink) content.href = m.url;
+  const close = document.createElement('button');
+  close.className = 'site-message-close';
+  close.textContent = '✕';
+  close.setAttribute('aria-label', currentLang === 'fr' ? 'Fermer le message' : 'Dismiss message');
+  close.onclick = () => {
+    try { sessionStorage.setItem('closed-message', m.id); } catch (e) {}
+    box.classList.remove('visible-message');
+  };
+  box.append(content, close);
+}
+fetch('messages.json', { cache: 'no-cache' })
+  .then(r => r.ok ? r.json() : null)
+  .then(m => { messages = (m && m.messages) || []; renderMessage(); })
+  .catch(() => {});
 
 // ── Subject chips ──
 function selectChip(btn) {
