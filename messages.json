@@ -1,9 +1,33 @@
 {
-  "id": "test-3",
-  "fr": "INFORMATION | Ceci est un message de test en gras. La flèche ouvre l'App Store et la croix demande confirmation avant de masquer le message.",
-  "en": "INFORMATION | This is a test message in bold. The arrow opens the App Store and the cross asks before hiding the message.",
-  "url": "https://apps.apple.com/fr/app/ma-lecture-biblique/id6765631760",
-  "maxVersion": "1.4.1",
-  "expire": "2027-01-03",
-  "site": false
+  "messages": [
+    {
+      "id": "test-6",
+      "date": "2027-01-01",
+      "fr": "TEST | Le message le plus récent apparaît en tête de la liste. La flèche ouvre l'App Store.",
+      "en": "TEST | The latest message appears at the top of the list. The arrow opens the App Store.",
+      "url": "https://apps.apple.com/fr/app/ma-lecture-biblique/id6765631760",
+      "maxVersion": "1.4.1",
+      "expire": "2027-01-03",
+      "site": false
+    },
+    {
+      "id": "test-5",
+      "date": "2026-12-28",
+      "fr": "TEST | Ce message ouvre le site de l'application.",
+      "en": "TEST | This message opens the app's website.",
+      "url": "https://caribtechstudio.github.io/ma-lecture-biblique/",
+      "maxVersion": "1.4.1",
+      "expire": "2027-01-03",
+      "site": false
+    },
+    {
+      "id": "test-4",
+      "date": "2026-12-20",
+      "fr": "TEST | Ce message est une simple information, sans lien.",
+      "en": "TEST | This message is plain information, with no link.",
+      "maxVersion": "1.4.1",
+      "expire": "2027-01-03",
+      "site": false
+    }
+  ]
 }
