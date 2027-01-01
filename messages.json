@@ -1,0 +1,8 @@
+{
+  "id": "test-1",
+  "fr": "INFORMATION | Ceci est un message de test. Il s'affiche en entier, même s'il tient sur plusieurs lignes.",
+  "en": "INFORMATION | This is a test message. It is shown in full, even when it spans several lines.",
+  "url": "https://caribtechstudio.github.io/ma-lecture-biblique/",
+  "maxVersion": "1.4.1",
+  "expire": "2027-01-03"
+}
