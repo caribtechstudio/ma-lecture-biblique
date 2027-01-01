@@ -1,8 +1,9 @@
 {
-  "id": "test-1",
-  "fr": "INFORMATION | Ceci est un message de test. Il s'affiche en entier, même s'il tient sur plusieurs lignes.",
-  "en": "INFORMATION | This is a test message. It is shown in full, even when it spans several lines.",
-  "url": "https://caribtechstudio.github.io/ma-lecture-biblique/",
+  "id": "test-2",
+  "fr": "INFORMATION | Ceci est un deuxième message de test. La flèche ouvre l'App Store et la croix demande confirmation avant de masquer le message.",
+  "en": "INFORMATION | This is a second test message. The arrow opens the App Store and the cross asks before hiding the message.",
+  "url": "https://apps.apple.com/fr/app/ma-lecture-biblique/id6765631760",
   "maxVersion": "1.4.1",
-  "expire": "2027-01-03"
+  "expire": "2027-01-03",
+  "site": false
 }
