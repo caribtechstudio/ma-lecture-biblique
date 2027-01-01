@@ -1,30 +1,52 @@
 {
   "messages": [
     {
-      "id": "test-6",
+      "id": "test-9",
       "date": "2027-01-01",
-      "fr": "TEST | Le message le plus récent apparaît en tête de la liste. La flèche ouvre l'App Store.",
-      "en": "TEST | The latest message appears at the top of the list. The arrow opens the App Store.",
+      "fr": {
+        "title": "TEST | Une mise à jour est disponible",
+        "text": "Voici le contenu complet du message, affiché dans l'application.\n\nLe bouton ci-dessous est facultatif : il n'apparaît que si le message contient un lien.",
+        "button": "Voir sur l'App Store"
+      },
+      "en": {
+        "title": "TEST | An update is available",
+        "text": "This is the full message, shown inside the app.\n\nThe button below is optional: it only appears when the message has a link.",
+        "button": "View on the App Store"
+      },
       "url": "https://apps.apple.com/fr/app/ma-lecture-biblique/id6765631760",
       "maxVersion": "1.4.1",
       "expire": "2027-01-03",
       "site": false
     },
     {
-      "id": "test-5",
+      "id": "test-8",
       "date": "2026-12-28",
-      "fr": "TEST | Ce message ouvre le site de l'application.",
-      "en": "TEST | This message opens the app's website.",
+      "fr": {
+        "title": "TEST | Une page du site",
+        "text": "Ce lien ouvre la page web sans quitter l'application.",
+        "button": "Lire la page"
+      },
+      "en": {
+        "title": "TEST | A page on the website",
+        "text": "This link opens the web page without leaving the app.",
+        "button": "Read the page"
+      },
       "url": "https://caribtechstudio.github.io/ma-lecture-biblique/",
       "maxVersion": "1.4.1",
       "expire": "2027-01-03",
       "site": false
     },
     {
-      "id": "test-4",
+      "id": "test-7",
       "date": "2026-12-20",
-      "fr": "TEST | Ce message est une simple information, sans lien.",
-      "en": "TEST | This message is plain information, with no link.",
+      "fr": {
+        "title": "TEST | Une simple information",
+        "text": "Ce message n'a pas de lien : il se lit entièrement dans l'application."
+      },
+      "en": {
+        "title": "TEST | Plain information",
+        "text": "This message has no link: it is read entirely in the app."
+      },
       "maxVersion": "1.4.1",
       "expire": "2027-01-03",
       "site": false
