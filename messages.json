@@ -1,7 +1,7 @@
 {
-  "id": "test-2",
-  "fr": "INFORMATION | Ceci est un deuxième message de test. La flèche ouvre l'App Store et la croix demande confirmation avant de masquer le message.",
-  "en": "INFORMATION | This is a second test message. The arrow opens the App Store and the cross asks before hiding the message.",
+  "id": "test-3",
+  "fr": "INFORMATION | Ceci est un message de test en gras. La flèche ouvre l'App Store et la croix demande confirmation avant de masquer le message.",
+  "en": "INFORMATION | This is a test message in bold. The arrow opens the App Store and the cross asks before hiding the message.",
   "url": "https://apps.apple.com/fr/app/ma-lecture-biblique/id6765631760",
   "maxVersion": "1.4.1",
   "expire": "2027-01-03",
